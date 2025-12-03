@@ -1,2 +1,19 @@
 
 /* Your CSS Code here. */
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 8px;
+}
+
+.nested-table {
+    width: 100%;
+    margin: 20px 0;
+}
+
+.black-cell {
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
